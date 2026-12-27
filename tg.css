@@ -1,0 +1,7 @@
+/* Мини-апп Telegram: отступы под шапку и полосу внизу экрана */
+.tg{--tt:calc(var(--tg-safe-area-inset-top,0px) + var(--tg-content-safe-area-inset-top,0px));--tb:var(--tg-safe-area-inset-bottom,0px)}
+.tg body{padding-top:var(--tt);padding-bottom:calc(84px + var(--tb));-webkit-tap-highlight-color:transparent}
+.tg nav{padding-bottom:var(--tb)}.tg .bar{top:var(--tt)}
+.tg .stage{padding-top:calc(16px + var(--tt));padding-bottom:calc(16px + var(--tb))}
+.tgb #back{display:none}
+.tg .list span,.tg .outp{overflow-wrap:anywhere}
